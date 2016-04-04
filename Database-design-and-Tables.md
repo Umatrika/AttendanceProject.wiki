@@ -6,6 +6,11 @@ Database Tables Used:
 4. Instructor Table  
 5. Subject Table  
 6. Attendance Table  
+
+
+
+Class Diagram: (Coming Soon)  
+
  
  
   
