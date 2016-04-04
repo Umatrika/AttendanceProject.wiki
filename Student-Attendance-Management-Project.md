@@ -8,8 +8,8 @@ Created 3 branches: Master, Local and newFeature.
 **Project MileStone: **   
 
 Week 7:  
-* Select Partner  
-* Decide Project  
+* Select Partner - Uma Rani, Chingiz
+* Decide Project - Student Attendance Management Project
 * Designed Master Page and Login Screen
 
 Week 8:
