@@ -1,4 +1,4 @@
-Database Tables Used:  
+Database Tables Used (Under Process):  
 
 1. Login Table  
 2. Register Instructor Table  
