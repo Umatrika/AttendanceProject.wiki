@@ -10,7 +10,7 @@ Created 3 branches: Master, Local and newFeature.
 Week 7:  
 * Select Partner - Uma Rani, Chingiz
 * Decide Project - Student Attendance Management Project
-* Designed Master Page and Login Screen
+* Designed Master Page and Login Screen - Added Login Page with Master Page
 
 Week 8:
 * Verfied the Login  
