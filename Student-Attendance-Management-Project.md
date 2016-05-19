@@ -2,11 +2,11 @@
 
 **Goal**  
 
-The objective of the project is to integrate the tools that we have covered in the course, including HTML, CSS, ASP.net and databases. While working on this project, you will experience the “learning-by-doing” of how to design client/server applications for real-world problems.  
+The objective of the project is to integrate the tools that we have covered in the course, including HTML, CSS, ASP.net and databases. While working on this project, we will experience the “learning-by-doing” of how to design client/server applications for real-world problems.  
 
 The project is to build part of a website for “Student Attendance Management website”. This website will be developed for recording the attendance of the students on the daily basis in the college. Here the Instructor, who is teaching the subjects and will be responsible for recording the attendance of the students. Each instructor will be given a separate username and password based on the subject they teach.  
 
-**Requirements**
+**Requirements**  
 The Student Attendance Management site allows the user to access his/her class information. Below are the details of the requirements.  
 1. The main login screen should have username and password and buttons to allow the user to log in. It also provides a link or a button to allow the user to register a new user.  
 2. When the user successfully login, the main screen will provide access to the instructor page.  
